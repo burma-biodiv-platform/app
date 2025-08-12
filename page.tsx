@@ -301,7 +301,6 @@ export default function App() {
         <main className="p-4 sm:p-8 bg-white rounded-2xl shadow-inner">
           {renderContent()}
         </main>
-        
       </div>
     </div>
   );
